@@ -4,7 +4,7 @@ A small notebook for collaboration ideas, kept in this browser: add a note with 
 (Draft, Open, Active, Done), search the notes, remove one. Open and Active notes count as "living threads".
 Notes are saved in `localStorage` on this device only.
 
-Live: https://collaborations.bookchaowalit.com (deployed by Vercel CLI; it can lag `main`, see `PRODUCT.md`).
+Live: https://collaborations.bookchaowalit.com (Vercel project Git-linked to `main`, a push to `main` starts a deploy; see `PRODUCT.md`).
 
 ## What it does not do
 
